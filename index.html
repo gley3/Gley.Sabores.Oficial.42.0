@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Gley Sabores | Braga</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fff8ed;color:#3b2118}
+header{background:#32170e;padding:15px 6%;display:flex;align-items:center;justify-content:space-between;color:white;position:sticky;top:0;z-index:100;box-shadow:0 3px 15px #0002}
+.logo{font-family:Georgia,serif;font-size:36px;font-style:italic}.logo span{color:#d99a32}nav{display:flex;gap:22px}
+.idioma{display:flex;align-items:center;gap:6px}
+.idioma select{background:#fff;color:#32170e;border:0;border-radius:8px;padding:9px 10px;font-weight:bold;cursor:pointer}nav a{color:white;text-decoration:none;font-weight:bold}.telefone{background:#f57c16;padding:11px 14px;border-radius:9px;color:white;text-decoration:none;font-weight:bold}
+.hero{min-height:570px;display:grid;grid-template-columns:1fr 1fr;background:#3b1e13}.hero-texto{padding:65px;display:flex;flex-direction:column;justify-content:center;color:white}.pequeno{color:#e2a63c;font-weight:bold;letter-spacing:2px;margin-bottom:15px;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:54px;line-height:1.05;margin-bottom:25px}.hero h1 span{color:#e2a63c}.hero p{font-size:18px;line-height:1.7;max-width:520px;margin-bottom:30px;color:#f7e9dc}.botao{background:#279653;color:white;padding:16px 22px;border-radius:9px;text-decoration:none;font-weight:bold;width:max-content}
+.hero-foto{
+min-height:570px;
+padding:28px;
+display:grid;
+grid-template-columns:1fr 1fr;
+grid-template-rows:1.15fr .85fr;
+gap:14px;
+background:#2d160d;
+}
+.hero-foto .foto{
+border-radius:20px;
+background-position:center;
+background-size:cover;
+box-shadow:0 12px 28px #0006;
+overflow:hidden;
+position:relative;
+}
+.hero-foto .foto:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,transparent 55%,rgba(30,12,5,.28));
+}
+.hero-foto .foto-gley{
+grid-column:1 / 3;
+background-image:url("https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1400");
+}
+.hero-foto .foto-coxinha{
+background-image:url("https://static.itdg.com.br/images/640-400/12d6edf758753748df23c3b69a2258fc/279010-original.jpg");
+}
+.hero-foto .foto-pastel{
+background-image:url("https://receitasbrasileira.com.br/storage/2025/01/As-10-melhores-comida-de-rua-brasileira-Sabores-do-Brasil-1024x683.png");
+}
+.menu-section{max-width:1150px;margin:auto;padding:70px 20px}.titulo{text-align:center;margin-bottom:40px}.titulo h2,.contacto h2{font-family:Georgia,serif;font-size:48px;margin-bottom:10px}.titulo p{color:#806b5b;font-size:18px}
+.destaques{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:60px}.card{background:white;border-radius:18px;padding:28px 20px;text-align:center;box-shadow:0 8px 25px #4628141f}.card .emoji{font-size:65px;margin-bottom:12px}.card h3{font-family:Georgia,serif;font-size:25px;margin-bottom:8px}.card p{color:#806b5b;line-height:1.5}
+.categoria{font-family:Georgia,serif;color:#6e3820;font-size:33px;margin:40px 0 20px;border-bottom:1px solid #dfc9a5;padding-bottom:10px}.lista{display:grid;grid-template-columns:1fr 1fr;gap:8px 25px}.produto{display:flex;justify-content:space-between;align-items:center;padding:15px 8px;border-bottom:1px solid #eadcc8;background:#ffffff8c}.preco{color:#a9601c;font-weight:bold;white-space:nowrap;margin-left:15px}
+.sumos-caixa{background:#fff;border-radius:18px;padding:25px;box-shadow:0 8px 25px #4628141a}.sumo-intro{text-align:center;color:#806b5b;margin-bottom:22px;line-height:1.6}.sumo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.sumo{padding:14px;border-radius:12px;background:#fff7e8;border:1px solid #eadcc8}.sumo strong{display:block;margin-bottom:5px}.sumo small{color:#806b5b;line-height:1.4}
+.sobre{background:#3b2118;color:white;padding:70px 20px}.sobre-conteudo{max-width:1000px;margin:auto;text-align:center}.sobre h2{color:#e1aa4b;font-family:Georgia,serif;font-size:48px;margin-bottom:20px}.sobre p{line-height:1.8;color:#f3e3d1;font-size:17px;max-width:750px;margin:auto}.contacto{background:#f1dfc2;text-align:center;padding:70px 20px}.contacto p{margin:12px;font-size:17px}.contacto a{color:#713b20;font-weight:bold}.mapa{display:inline-block;margin-top:20px;padding:14px 22px;background:#279653;color:white!important;border-radius:9px;text-decoration:none}footer{background:#28130c;color:#ead9c2;text-align:center;padding:28px}
+.ia-botao{position:fixed;right:20px;bottom:125px;background:#32170e;color:white;border:3px solid #e2a63c;padding:13px 20px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:500;box-shadow:0 5px 20px #0005}.ia-caixa{display:none;position:fixed;right:20px;bottom:180px;width:370px;max-width:calc(100% - 30px);background:white;border-radius:18px;box-shadow:0 10px 40px #0005;overflow:hidden;z-index:499}.ia-topo{background:#32170e;color:white;padding:17px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}.ia-fechar{background:none;border:0;color:white;font-size:20px;cursor:pointer}.ia-mensagens{height:310px;overflow-y:auto;padding:15px;background:#fffaf3}.mensagem{margin-bottom:12px;padding:11px 13px;border-radius:12px;max-width:92%;line-height:1.5;word-wrap:break-word}.bot{background:#eadcc8}.usuario{background:#d6f1df;margin-left:auto}.ia-perguntas{padding:10px;display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid #ddd}.pergunta{border:0;background:#f1dfc2;padding:8px 10px;border-radius:15px;cursor:pointer;font-size:12px}.ia-enviar{display:flex;border-top:1px solid #ddd}.ia-enviar input{flex:1;padding:14px;border:0;outline:none;font-size:15px}.ia-enviar button{background:#279653;color:white;border:0;padding:0 18px;font-weight:bold;cursor:pointer}
+@media(max-width:800px){
+.idioma{order:3;width:100%;justify-content:flex-end}.idioma select{padding:8px}
+.hero-foto{min-height:420px;padding:16px;grid-template-rows:1fr .8fr}
+header{padding:13px 18px;flex-wrap:wrap;gap:10px}.logo{font-size:30px}nav{display:none}.telefone{font-size:12px;padding:9px}.hero{grid-template-columns:1fr}.hero-texto{padding:50px 25px}.hero h1{font-size:42px}.hero-foto{min-height:320px}.destaques{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.sumo-grid{grid-template-columns:1fr}.sobre h2,.titulo h2,.contacto h2{font-size:40px}.ia-botao{right:15px;bottom:90px}.ia-caixa{right:10px;bottom:145px;width:calc(100% - 20px)}}
+
+/* ===== GLEY SABORES 2.0 ===== */
+.promocao{max-width:1150px;margin:0 auto;padding:0 20px 10px}
+.promo-card{background:linear-gradient(135deg,#f57c16,#e2a63c);color:#fff;border-radius:22px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 12px 30px #7a3d1d33}
+.promo-card h3{font-family:Georgia,serif;font-size:30px;margin-bottom:6px}.promo-card p{font-size:17px;line-height:1.5}.promo-preco{font-size:34px;font-weight:900;white-space:nowrap}
+.promo-btn,.adicionar{border:0;background:#279653;color:#fff;padding:12px 16px;border-radius:10px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.promo-btn{background:#32170e}
+.acoes-produto{display:flex;align-items:center;gap:10px}.adicionar{padding:8px 12px;font-size:13px}
+.produto{gap:12px}.produto strong{flex:1}
+.carrinho-flutuante{position:fixed;right:20px;bottom:190px;z-index:498;background:#279653;color:#fff;border:0;border-radius:999px;padding:14px 18px;font-weight:900;box-shadow:0 8px 24px #0004;cursor:pointer}
+.carrinho-flutuante span{background:#fff;color:#279653;border-radius:50%;padding:2px 7px;margin-left:5px}
+.carrinho-painel{display:none;position:fixed;right:20px;bottom:125px;width:360px;max-width:calc(100% - 30px);background:#fff;border-radius:18px;box-shadow:0 12px 45px #0006;z-index:600;overflow:hidden}
+.carrinho-topo{background:#32170e;color:#fff;padding:16px;font-weight:900;display:flex;justify-content:space-between}.carrinho-fechar{border:0;background:none;color:#fff;font-size:20px;cursor:pointer}
+.carrinho-itens{padding:14px;max-height:280px;overflow:auto}.carrinho-vazio{text-align:center;color:#806b5b;padding:25px 10px}
+.carrinho-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #eadcc8}.carrinho-item button{border:0;background:#eadcc8;border-radius:6px;padding:2px 7px;cursor:pointer}
+.carrinho-total{padding:14px;border-top:1px solid #ddd;font-size:20px;font-weight:900;text-align:right}
+.finalizar{margin:0 14px 14px;width:calc(100% - 28px);border:0;background:#279653;color:#fff;padding:14px;border-radius:10px;font-weight:900;cursor:pointer}
+.busca{max-width:1150px;margin:0 auto 25px;padding:0 20px}.busca input{width:100%;padding:15px 18px;border:1px solid #dfc9a5;border-radius:12px;font-size:16px;outline:none;background:#fff}
+@media(max-width:800px){.promo-card{flex-direction:column;align-items:flex-start}.promo-preco{font-size:30px}.carrinho-flutuante{right:15px;bottom:175px}.carrinho-painel{right:10px;bottom:135px}}
+
+
+/* ===== CONTROLOS FLUTUANTES MÓVEIS ===== */
+.ia-botao,.carrinho-flutuante{
+  touch-action:none;
+  user-select:none;
+  cursor:grab;
+}
+.ia-botao:active,.carrinho-flutuante:active{cursor:grabbing}
+.arrastar-ajuda{
+  position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
+  z-index:700;background:#32170e;color:#fff;padding:8px 13px;border-radius:20px;
+  font-size:12px;box-shadow:0 4px 15px #0004;display:none;
+}
+
+</style>
+<style>
+.aviso-loja{max-width:1150px;margin:0 auto 18px;padding:0 20px}
+.aviso-loja-box{background:#fff7e8;border:1px solid #e8c98e;border-radius:14px;padding:15px 18px;color:#4d301d;line-height:1.5}
+</style>
+<style>
+/* Novas melhorias */
+.destaques .card{transition:.2s;cursor:pointer}.destaques .card:hover{transform:translateY(-4px);box-shadow:0 10px 25px #0002}
+.pedido-escolha{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 30px}.pedido-escolha button{border:1px solid #eadcc8;background:#fff;border-radius:16px;padding:18px 10px;font-weight:900;font-size:15px;cursor:pointer}.pedido-escolha button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0001}
+.destaque-badge{display:inline-block;background:#fff1cf;border-radius:999px;padding:5px 9px;font-size:12px;font-weight:900;margin-bottom:8px}
+.horario-pedido{padding:12px 14px;border-top:1px solid #eadcc8}.horario-pedido label{display:block;font-weight:900;margin-bottom:7px}.horario-pedido select{width:100%;padding:10px;border:1px solid #d8c7b4;border-radius:10px;background:#fff}
+.recomendacao-ia{margin:10px 14px;padding:12px;background:#f8f1e8;border-radius:12px}.recomendacao-ia button{margin-top:7px;border:0;border-radius:9px;padding:8px 12px;font-weight:800;cursor:pointer}
+@media(max-width:800px){.pedido-escolha{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<style>
+.produto-consulta { position: relative; }
+.produto-consulta::after {
+  content: "CONSULTAR";
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 800;
+  margin-left: .35rem;
+  padding: .18rem .4rem;
+  border-radius: .35rem;
+}
+.produto-consulta button:disabled {
+  opacity: .85;
+  cursor: pointer;
+}
+</style>
+
+
+<script>
+window.GLEY_CONFIG = window.GLEY_CONFIG || {
+  whatsapp: "351000000000"
+};
+</script>
+
+<style>
+.btn-consultar-sumos{
+  border:0;
+  border-radius:8px;
+  padding:6px 10px;
+  margin-left:8px;
+  cursor:pointer;
+  font-weight:700;
+}
+.sumos-consulta{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+</style>
+
+<style>
+.sumos-consulta-fixo{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:14px 0;
+  border-top:1px solid rgba(120,70,30,.2);
+  border-bottom:1px solid rgba(120,70,30,.2);
+}
+.btn-consultar-sumos{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:#299b58;
+  color:#fff;
+  border:0;
+  border-radius:12px;
+  padding:10px 16px;
+  font-weight:800;
+  font-size:16px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+</style>
+
+
+<style>
+.destaque-abacaxi{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:14px;
+  margin:10px 0;
+  border-radius:12px;
+  border:1px solid rgba(120,70,30,.18);
+}
+.destaque-abacaxi div{display:flex;flex-direction:column;gap:4px}
+.destaque-abacaxi span{font-size:.85rem;font-weight:600}
+.btn-adicionar-abacaxi{
+  background:#299b58;
+  color:#fff;
+  border:0;
+  border-radius:10px;
+  padding:10px 14px;
+  font-weight:800;
+  cursor:pointer;
+}
+</style>
+</head>
+<body>
+<header><div class="logo">Gley <span>Sabores</span></div><nav><a href="#inicio" data-i18n="navInicio">INÍCIO</a><a href="#menu" data-i18n="navMenu">MENU</a><a href="#sobre" data-i18n="navSobre">SOBRE</a><a href="#contacto" data-i18n="navContacto">CONTACTO</a></nav><div class="idioma"><span>🌐</span><select id="seletorIdioma" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option></select></div>
+<a class="telefone" href="tel:+351919037858">☎ +351 919 037 858</a></header>
+<section class="hero" id="inicio"><div class="hero-texto"><div class="pequeno" data-i18n="heroPequeno">Sabores brasileiros em Braga</div><h1 data-i18n="heroTitulo">O verdadeiro <span>sabor do Brasil</span> pertinho de você!</h1><p data-i18n="heroTexto">Coxinhas, pastéis, empadas, lanches, doces e sumos naturais preparados com carinho para trazer aquele gostinho do Brasil para Braga.</p><a class="botao" href="https://wa.me/351919037858" target="_blank" data-i18n="whatsappBotao">💬 FALAR PELO WHATSAPP</a></div><div class="hero-foto">
+<div class="foto foto-gley" title="Gley Sabores"></div>
+<div class="foto foto-coxinha" title="Coxinha"></div>
+<div class="foto foto-pastel" title="Pastel brasileiro"></div>
+</div></section>
+
+
+<div class="aviso-loja"><div class="aviso-loja-box" id="avisoLoja" data-i18n="avisoLoja"></div></div><main class="menu-section" id="menu"><div class="titulo"><h2 data-i18n="menuTitulo">Nosso Menu</h2><p data-i18n="menuSubtitulo">Confira nossas delícias brasileiras!</p></div>
+<div class="destaques" id="destaquesProdutos">
+<div class="card"><span class="destaque-badge">🔥 <span data-i18n="maisPedido">Mais pedido</span></span><h3>Coxinhas</h3><p>Coxinha de frango e frango com catupiry.</p><button class="adicionar" onclick="adicionarAoCarrinhoPorNome('Coxinha de frango','3,00 €')" data-i18n="adicionar">+ Adicionar</button></div>
+<div class="card"><span class="destaque-badge">⭐ <span data-i18n="recomendado">Recomendado</span></span><h3>Pastéis</h3><p>Queijo, pizza, frango e carne.</p><button class="adicionar" onclick="adicionarAoCarrinhoPorNome('Pastel de queijo','4,00 €')" data-i18n="adicionar">+ Adicionar</button></div>
+<div class="card"><span class="destaque-badge">🧃 <span data-i18n="destaqueSumo">Destaque</span></span><h3>Sumos naturais</h3><p>Vários sabores preparados na loja.</p><button class="adicionar" onclick="adicionarAoCarrinhoPorNome('Maracujá','4,00 €')" data-i18n="adicionar">+ Adicionar</button></div>
+</div>
+<div class="pedido-escolha" aria-label="Escolha seu pedido">
+<button onclick="irCategoria('salgadosTitulo')">🥟 <span data-i18n="escolhaSalgados">Salgados</span></button>
+<button onclick="irCategoria('pasteisTitulo')">🥠 <span data-i18n="escolhaPasteis">Pastéis</span></button>
+<button onclick="irCategoria('lanchesTitulo')">🍔 <span data-i18n="escolhaLanches">Lanches</span></button>
+<button onclick="irCategoria('docesTitulo')">🍫 <span data-i18n="escolhaDoces">Doces</span></button>
+</div>
+<div class="destaques"><div class="card"><h3>Coxinhas</h3><p>Coxinhas de frango e frango com catupiry.</p></div><div class="card"><h3>Pastéis</h3><p>Pastéis de queijo, pizza, frango e carne.</p></div><div class="card"><div class="emoji">🧃</div><h3>Sumos naturais</h3><p>Vários sabores preparados para acompanhar a sua refeição.</p></div></div>
+<div class="busca"><input id="buscaProdutos" type="search" placeholder="🔎 Procurar no menu..." aria-label="Procurar no menu" data-i18n-placeholder="buscaPlaceholder"></div>
+
+<h3 class="categoria" data-i18n="salgadosTitulo">Salgados</h3><div class="lista">
+<div class="produto" data-produto="Coxinha de frango"><strong>Coxinha de frango</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Coxinha de frango" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Coxinha frango / catupiry"><strong>Coxinha frango / catupiry</strong><div class="acoes-produto"><span class="preco">3,50 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Coxinha frango / catupiry" data-preco="3,50 €">+ Adicionar</button></div></div><div class="produto" data-produto="Bauru"><strong>Bauru</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Bauru" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Empada de frango"><strong>Empada de frango</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Empada de frango" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Empada de camarão"><strong>Empada de camarão</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Empada de camarão" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Empada de queijo"><strong>Empada de queijo</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Empada de queijo" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Samba — Cestinha de Coimbra"><strong>Samba — Cestinha de Coimbra</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Samba — Cestinha de Coimbra" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Tarte de queijo"><strong>Tarte de queijo</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Tarte de queijo" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Joelho de frango"><strong>Joelho de frango</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Joelho de frango" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Joelho de queijo / frango"><strong>Joelho de queijo / frango</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Joelho de queijo / frango" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Quiches diversas"><strong>Quiches diversas</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Quiches diversas" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Esfirras diversas"><strong>Esfirras diversas</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Esfirras diversas" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Kibe tradicional"><strong>Kibe tradicional</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Kibe tradicional" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Kibe com queijo"><strong>Kibe com queijo</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Kibe com queijo" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Bola de Braga"><strong>Bola de Braga</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Bola de Braga" data-preco="3,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Bola de queijo"><strong>Bola de queijo</strong><div class="acoes-produto"><span class="preco">3,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Bola de queijo" data-preco="3,00 €">+ Adicionar</button></div></div></div>
+<h3 class="categoria" data-i18n="pasteisTitulo">Pastéis</h3><div class="lista"><div class="produto" data-produto="Pastel de queijo"><strong>Pastel de queijo</strong><div class="acoes-produto"><span class="preco">4,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de queijo" data-preco="4,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Pastel de pizza"><strong>Pastel de pizza</strong><div class="acoes-produto"><span class="preco">4,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de pizza" data-preco="4,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Pastel de frango"><strong>Pastel de frango</strong><div class="acoes-produto"><span class="preco">4,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de frango" data-preco="4,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Pastel de carne"><strong>Pastel de carne</strong><div class="acoes-produto"><span class="preco">4,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de carne" data-preco="4,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Pastel de frango + queijo"><strong>Pastel de frango + queijo</strong><div class="acoes-produto"><span class="preco">4,50 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de frango + queijo" data-preco="4,50 €">+ Adicionar</button></div></div><div class="produto" data-produto="Pastel de carne + queijo"><strong>Pastel de carne + queijo</strong><div class="acoes-produto"><span class="preco">4,50 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Pastel de carne + queijo" data-preco="4,50 €">+ Adicionar</button></div></div></div>
+<h3 class="categoria" data-i18n="lanchesTitulo">🍔 Lanches</h3><div class="lista"><div class="produto" data-produto="Hambúrguer"><strong>Hambúrguer</strong><div class="acoes-produto"><span class="preco">7,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Hambúrguer" data-preco="7,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Hot Dog"><strong>Hot Dog</strong><div class="acoes-produto"><span class="preco">7,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Hot Dog" data-preco="7,00 €">+ Adicionar</button></div></div></div>
+<h3 class="categoria" data-i18n="docesTitulo">🍫 Doces</h3><div class="produto"><strong>🍰 Bolo Red Belga</strong><div class="acoes-produto"><span class="preco">Consultar</span><button class="adicionar" onclick="consultarBolo('Bolo Red Belga')">💬 Consultar</button></div></div>
+<div class="produto"><strong>🍰 Bolo Ninho Supremo</strong><div class="acoes-produto"><span class="preco">Consultar</span><button class="adicionar" onclick="consultarBolo('Bolo Ninho Supremo')">💬 Consultar</button></div></div>
+<div class="produto"><strong>🍫 Bolo de Chocolate</strong><div class="acoes-produto"><span class="preco">Consultar</span><button class="adicionar" onclick="consultarBolo('Bolo de Chocolate')">💬 Consultar</button></div></div><div class="lista"><div class="produto" data-produto="Brigadeiro"><strong>Brigadeiro</strong><div class="acoes-produto"><span class="preco">1,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Brigadeiro" data-preco="1,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Beijinho"><strong>Beijinho</strong><div class="acoes-produto"><span class="preco">1,00 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Beijinho" data-preco="1,00 €">+ Adicionar</button></div></div><div class="produto" data-produto="Casadinho"><strong>Casadinho</strong><div class="acoes-produto"><span class="preco">1,50 €</span><button class="adicionar" onclick="adicionarAoCarrinho(this)" data-nome="Casadinho" data-preco="1,50 €">+ Adicionar</button></div></div></div>
+<h3 class="categoria" data-i18n="sumosTitulo">🧃 Sumos / Sucos naturais <small>(CONSULTAR DISPONIBILIDADE)</small></h3><div class="sumos-caixa"><p class="sumo-intro">Sumos naturais de vários sabores.<br><strong>Todos os sumos: 4,00 € · Cajá e Caju: 4,50 €</strong><br><br><strong>🤖 Pergunte à nossa assistente qual sumo ou produto ela recomenda!</strong></p>
+<div class="sumo-grid"><div class="sumo"><strong>🥤 Cupuaçu — 4,00 €</strong><small>Sabor tropical marcante e cremoso.</small></div><div class="sumo"><strong>🍒 Acerola — 4,00 €</strong><small>Sabor frutado e refrescante.</small></div><div class="sumo"><strong>🍇 Açaí — 4,00 €</strong><small>Uma opção de sabor amazónico.</small></div><div class="sumo"><strong>🍈 Goiaba — 4,00 €</strong><small>Doce, aromática e refrescante.</small></div><div class="sumo"><strong>🥭 Manga — 4,00 €</strong><small>Doce e tropical.</small></div><div class="sumo"><strong>🍋 Maracujá — 4,00 €</strong><small>Aromático e refrescante.</small></div><div class="sumo"><strong>🍓 Morango — 4,00 €</strong><small>Frutado e saboroso.</small></div><div class="sumo"><strong>🍊 Caju — 4,50 €</strong><small>Sabor tropical brasileiro.</small></div><div class="sumo"><strong>🥑 Abacate — 4,00 €</strong><small>Opção cremosa.</small></div><div class="sumo"><strong>🥥 Coco — 4,00 €</strong><small>Clássico sabor tropical.</small></div><div class="sumo"><strong>🟢 Umbu — 4,00 €</strong><small>Ácido e refrescante.</small></div><div class="sumo"><strong>🟤 Tamarindo — 4,00 €</strong><small>Agridoce e diferente.</small></div><div class="sumo"><strong>🍫 Cacau — 4,00 €</strong><small>Sabor intenso de cacau.</small></div><div class="sumo"><strong>🥤 Vitamina de fruta — 4,00 €</strong><small>Opção cremosa preparada com fruta.</small></div><div class="sumo"><strong>🟠 Cajá — 4,50 €</strong><small>Sabor tropical, ácido e refrescante.</small></div></div></div></main>
+<section class="sobre" id="sobre"><div class="sobre-conteudo"><h2 data-i18n="sobreTitulo">Feito com amor.</h2><p>Na Gley Sabores, cada receita é preparada com ingredientes selecionados e aquele toque especial que deixa a comida brasileira ainda mais saborosa.</p><br><p>Coxinhas, pastéis, salgados, lanches, doces e sumos preparados para você matar a saudade dos sabores do Brasil.</p></div></section>
+<section class="contacto" id="contacto"><h2 data-i18n="contactoTitulo">Onde estamos</h2><p>📍 Av. da Liberdade 571</p><p>Braga, Portugal</p><p>📞 <a href="tel:+351919037858">+351 919 037 858</a></p><p>💬 <a href="https://wa.me/351919037858" target="_blank">Falar pelo WhatsApp</a></p><p>⏰ Segunda a sábado: 07:00 às 20:00</p><p>Domingo: Fechado</p><a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Av.+da+Liberdade+571,+Braga,+Portugal" target="_blank">📍 VER NO GOOGLE MAPS</a></section>
+<footer>© 2026 Gley Sabores · Sabores brasileiros em Braga ❤️</footer>
+
+<button class="carrinho-flutuante" onclick="abrirCarrinho()" aria-label="Abrir carrinho">🛒 Pedido <span id="qtdCarrinho">0</span></button>
+<div class="carrinho-painel" id="carrinhoPainel">
+  <div class="carrinho-topo"><span>🛒 Seu pedido <small>(máx. 5 itens)</small></span><button class="carrinho-fechar" onclick="abrirCarrinho()">✕</button></div>
+  <div class="carrinho-itens" id="carrinhoItens"><div class="carrinho-vazio">Seu pedido está vazio.</div></div>
+  <div class="horario-pedido"><label for="horarioLevantamento" data-i18n="horarioTitulo">📅 Horário de levantamento</label><select id="horarioLevantamento"><option value="" data-i18n="escolherHorario">Escolha um horário</option><option>07:00</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select></div><div class="carrinho-total">Total: <span id="totalCarrinho">0,00 €</span></div>
+  <button class="finalizar" onclick="finalizarPedido()">💬 ENVIAR PEDIDO PELO WHATSAPP</button>
+</div>
+
+<button class="ia-botao" onclick="abrirIA()">🤖 Falar com a IA</button>
+<div class="ia-caixa" id="iaCaixa"><div class="ia-topo"><span>🤖 Assistente Gley Sabores</span><button class="ia-fechar" onclick="abrirIA()">✕</button></div><div class="ia-mensagens" id="mensagens"><div class="mensagem bot">👋 Olá! Sou a assistente da Gley Sabores!<br><br>Posso ajudar com o menu, preços, sumos, horários, localização e pedidos.<br><br>Também posso <strong>recomendar um produto</strong> para você experimentar. 😋</div></div>
+<div class="ia-perguntas"><button class="pergunta" onclick="perguntar('O que vocês têm?')">🍽️ Menu</button><button class="pergunta" onclick="perguntar('Qual é o melhor?')">⭐ Recomenda</button><button class="pergunta" onclick="perguntar('Quais sumos vocês têm?')">🧃 Sumos</button data-categoria="sumos"><button class="pergunta" onclick="mostrarMenuPastel()">🥠 Pastéis</button><button class="pergunta" onclick="perguntar('Qual salgado você recomenda?')">🥟 Salgado</button><button class="pergunta" onclick="perguntar('Qual é o preço da coxinha?')">💰 Preços</button><button class="pergunta" onclick="perguntar('Qual é o horário?')">⏰ Horário</button><button class="pergunta" onclick="perguntar('Onde vocês estão?')">📍 Local</button></div>
+<div class="ia-enviar"><input id="entradaIA" type="text" placeholder="Digite sua pergunta..." autocomplete="off"><button onclick="enviarPergunta()">Enviar</button></div></div>
+<script>
+const traducoes={
+pt:{
+  navInicio:"INÍCIO",
+  navMenu:"MENU",
+  navSobre:"SOBRE",
+  navContacto:"CONTACTO",
+  heroPequeno:"Sabores brasileiros em Braga",
+  heroTitulo:"O verdadeiro <span>sabor do Brasil</span> pertinho de você!",
+  heroTexto:"Coxinhas, pastéis, empadas, lanches, doces e sumos naturais preparados com carinho para trazer aquele gostinho do Brasil para Braga.",
+  whatsappBotao:"💬 FALAR PELO WHATSAPP",
+  menuTitulo:"Nosso Menu",
+  menuSubtitulo:"Confira nossas delícias brasileiras!",
+  salgadosTitulo:"Salgados",
+  pasteisTitulo:"Pastéis",
+  lanchesTitulo:"🍔 Lanches",
+  docesTitulo:"🍫 Doces",
+  sumosTitulo:"🧃 Sumos / Sucos naturais <small>(CONSULTAR DISPONIBILIDADE)</small>",
+  sobreTitulo:"Feito com amor.",
+  contactoTitulo:"Onde estamos",
+  placeholder:"Digite sua pergunta...",
+  enviar:"Enviar",
+  avisoLoja:"📦 <strong>Atenção:</strong> a quantidade de alguns produtos pode variar.<br><strong>Confirme a disponibilidade com a nossa equipe pelo WhatsApp antes de finalizar.</strong><br>Se o produto não estiver disponível, o pedido não poderá ser feito.<br><br>📍 <strong>Não fazemos entregas.</strong> O pedido deve ser levantado na loja.<br>Tenha certeza de que poderá vir buscar e o <strong>pagamento é feito no balcão, na retirada.</strong><br><br>🛒 <strong>As compras não serão guardadas.</strong> O pedido deve ser levantado na loja no momento combinado."
+,
+  maisPedido:"Mais pedido",recomendado:"Recomendado",destaqueSumo:"Destaque",adicionar:"+ Adicionar",escolhaSalgados:"Salgados",escolhaPasteis:"Pastéis",escolhaLanches:"Lanches",escolhaDoces:"Doces",horarioTitulo:"📅 Horário de levantamento",escolherHorario:"Escolha um horário",
+  buscaPlaceholder:"🔎 Procurar no menu..."},
+en:{
+  navInicio:"HOME",
+  navMenu:"MENU",
+  navSobre:"ABOUT",
+  navContacto:"CONTACT",
+  heroPequeno:"Brazilian flavors in Braga",
+  heroTitulo:"The true <span>taste of Brazil</span> close to you!",
+  heroTexto:"Coxinhas, pastries, savory snacks, sandwiches, sweets and natural juices made with care to bring the taste of Brazil to Braga.",
+  whatsappBotao:"💬 CHAT ON WHATSAPP",
+  menuTitulo:"Our Menu",
+  menuSubtitulo:"Check out our Brazilian treats!",
+  salgadosTitulo:"Savory Snacks",
+  pasteisTitulo:"Pastries",
+  lanchesTitulo:"🍔 Snacks",
+  docesTitulo:"🍫 Sweets",
+  sumosTitulo:"🧃 Natural Juices",
+  sobreTitulo:"Made with love.",
+  contactoTitulo:"Where we are",
+  placeholder:"Type your question...",
+  enviar:"Send",
+  avisoLoja:"📦 <strong>Attention:</strong> quantities of some products may vary.<br><strong>Confirm availability with our team on WhatsApp before finishing.</strong><br>If the product is unavailable, the order cannot be placed.<br><br>📍 <strong>We do not deliver.</strong> The order must be collected at the store.<br>Make sure you can come and collect it; <strong>payment is made at the counter when collecting.</strong><br><br>🛒 <strong>Purchases will not be held.</strong> The order must be collected at the store at the agreed time."
+,
+  maisPedido:"Best seller",recomendado:"Recommended",destaqueSumo:"Featured",adicionar:"+ Add",escolhaSalgados:"Savory snacks",escolhaPasteis:"Pastries",escolhaLanches:"Snacks",escolhaDoces:"Sweets",horarioTitulo:"📅 Pickup time",escolherHorario:"Choose a time",
+  buscaPlaceholder:"🔎 Search the menu..."},
+es:{
+  navInicio:"INICIO",
+  navMenu:"MENÚ",
+  navSobre:"SOBRE NOSOTROS",
+  navContacto:"CONTACTO",
+  heroPequeno:"Sabores brasileños en Braga",
+  heroTitulo:"El verdadero <span>sabor de Brasil</span> cerca de ti!",
+  heroTexto:"Coxinhas, pasteles, salados, bocadillos, dulces y zumos naturales preparados con cariño para llevar el sabor de Brasil a Braga.",
+  whatsappBotao:"💬 HABLAR POR WHATSAPP",
+  menuTitulo:"Nuestro Menú",
+  menuSubtitulo:"¡Descubre nuestras delicias brasileñas!",
+  salgadosTitulo:"Salados",
+  pasteisTitulo:"Pasteles",
+  lanchesTitulo:"🍔 Bocadillos",
+  docesTitulo:"🍫 Dulces",
+  sumosTitulo:"🧃 Zumos naturales",
+  sobreTitulo:"Hecho con amor.",
+  contactoTitulo:"Dónde estamos",
+  placeholder:"Escribe tu pregunta...",
+  enviar:"Enviar",
+  avisoLoja:"📦 <strong>Atención:</strong> la cantidad de algunos productos puede variar.<br><strong>Confirma la disponibilidad con nuestro equipo por WhatsApp antes de finalizar.</strong><br>Si el producto no está disponible, no se podrá realizar el pedido.<br><br>📍 <strong>No hacemos entregas.</strong> El pedido debe recogerse en la tienda.<br>Asegúrate de poder recogerlo; <strong>el pago se realiza en el mostrador al recogerlo.</strong><br><br>🛒 <strong>Las compras no se guardarán.</strong> El pedido debe recogerse en la tienda a la hora acordada."
+,
+  maisPedido:"Más pedido",recomendado:"Recomendado",destaqueSumo:"Destacado",adicionar:"+ Añadir",escolhaSalgados:"Salados",escolhaPasteis:"Pasteles",escolhaLanches:"Bocadillos",escolhaDoces:"Dulces",horarioTitulo:"📅 Hora de recogida",escolherHorario:"Elige una hora",
+  buscaPlaceholder:"🔎 Buscar en el menú..."},
+fr:{
+  navInicio:"ACCUEIL",
+  navMenu:"MENU",
+  navSobre:"À PROPOS",
+  navContacto:"CONTACT",
+  heroPequeno:"Saveurs brésiliennes à Braga",
+  heroTitulo:"Le vrai <span>goût du Brésil</span> près de chez vous !",
+  heroTexto:"Coxinhas, pâtisseries, snacks salés, sandwiches, douceurs et jus naturels préparés avec soin pour apporter le goût du Brésil à Braga.",
+  whatsappBotao:"💬 PARLER SUR WHATSAPP",
+  menuTitulo:"Notre Menu",
+  menuSubtitulo:"Découvrez nos spécialités brésiliennes !",
+  salgadosTitulo:"Snacks salés",
+  pasteisTitulo:"Pâtisseries",
+  lanchesTitulo:"🍔 Snacks",
+  docesTitulo:"🍫 Douceurs",
+  sumosTitulo:"🧃 Jus naturels",
+  sobreTitulo:"Fait avec amour.",
+  contactoTitulo:"Où nous trouver",
+  placeholder:"Écrivez votre question...",
+  enviar:"Envoyer",
+  avisoLoja:"📦 <strong>Attention :</strong> la quantité de certains produits peut varier.<br><strong>Confirmez la disponibilité avec notre équipe sur WhatsApp avant de finaliser.</strong><br>Si le produit n’est pas disponible, la commande ne pourra pas être passée.<br><br>📍 <strong>Nous ne faisons pas de livraisons.</strong> La commande doit être retirée en magasin.<br>Assurez-vous de pouvoir venir la chercher ; <strong>le paiement se fait au comptoir lors du retrait.</strong><br><br>🛒 <strong>Les achats ne seront pas conservés.</strong> La commande doit être retirée en magasin à l’heure convenue."
+}
+};
+
+const respostas={
+pt:{
+melhor:["😋 Eu recomendo a <strong>coxinha de frango</strong>!","🥠 Eu escolheria o <strong>pastel de frango + queijo</strong>.","🧃 Para algo refrescante, recomendo o <strong>sumo de maracujá</strong>.","🥟 Minha escolha seria a <strong>coxinha de frango com catupiry</strong>.","🥭 Para um sabor tropical, experimente o <strong>sumo de manga</strong>."],
+sumos:"🧃 Temos vários sumos: cupuaçu, acerola, açaí, goiaba, manga, maracujá, morango, cajá, caju, abacate, coco, umbu, tamarindo, cacau e vitamina de fruta. Os sumos custam <strong>4,00 €</strong>; <strong>cajá e caju 4,50 €</strong>.",
+precos:"💰 Coxinha de frango: <strong>3,00 €</strong>. Coxinha frango/catupiry: <strong>3,50 €</strong>. Pastéis: <strong>4,00 €</strong>; frango + queijo e carne + queijo: <strong>4,50 €</strong>. Hambúrguer e Hot Dog: <strong>7,00 €</strong>. Brigadeiro: <strong>1,00 €</strong>. Beijinho: <strong>1,00 €</strong>. Casadinho: <strong>1,50 €</strong>. Sumos: <strong>4,00 €</strong>; cajá e caju: <strong>4,50 €</strong>.",
+menu:"🍽️ Temos coxinhas, pastéis, empadas, kibes, esfirras, quiches, lanches, doces e vários sumos naturais.",
+horario:"⏰ Segunda a sábado, das <strong>07:00 às 20:00</strong>. Domingo fechado.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 De nada! Esperamos que aproveite os sabores da Gley Sabores!"
+,
+  maisPedido:"Plus demandé",recomendado:"Recommandé",destaqueSumo:"À la une",adicionar:"+ Ajouter",escolhaSalgados:"Snacks salés",escolhaPasteis:"Pâtisseries",escolhaLanches:"Snacks",escolhaDoces:"Douceurs",horarioTitulo:"📅 Heure de retrait",escolherHorario:"Choisissez une heure",
+  buscaPlaceholder:"🔎 Rechercher dans le menu..."},
+en:{
+melhor:["😋 I recommend the <strong>chicken coxinha</strong>!","🥠 I would choose the <strong>chicken + cheese pastry</strong>.","🧃 For something refreshing, I recommend the <strong>passion fruit juice</strong>.","🥟 My choice would be the <strong>chicken coxinha with catupiry</strong>.","🥭 For a tropical flavor, try the <strong>mango juice</strong>."],
+sumos:"🧃 We have cupuaçu, acerola, açaí, guava, mango, passion fruit, strawberry, cajá, cashew, avocado, coconut, umbu, tamarind, cocoa and fruit smoothie. Juices are <strong>€4.00</strong>; <strong>cajá and cashew €4.50</strong>.",
+precos:"💰 Chicken coxinha: <strong>€3.00</strong>. Chicken/catupiry coxinha: <strong>€3.50</strong>. Pastries: <strong>€4.00</strong>; chicken + cheese and meat + cheese: <strong>€4.50</strong>. Burger and Hot Dog: <strong>€7.00</strong>. Brigadeiro: <strong>€1.00</strong>. Beijinho: <strong>€1.00</strong>. Casadinho: <strong>€1.50</strong>. Juices: <strong>€4.00</strong>; cajá and cashew: <strong>€4.50</strong>.",
+menu:"🍽️ We have coxinhas, pastries, empadas, kibbeh, esfihas, quiches, snacks, sweets and natural juices.",
+horario:"⏰ Monday to Saturday, 07:00–20:00. Closed Sunday.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 You're welcome! Enjoy the flavors of Gley Sabores!"
+},
+es:{
+melhor:["😋 Recomiendo la <strong>coxinha de pollo</strong>!","🥠 Yo elegiría el <strong>pastel de pollo + queso</strong>.","🧃 Para algo refrescante, recomiendo el <strong>zumo de maracuyá</strong>.","🥟 Mi elección sería la <strong>coxinha de pollo con catupiry</strong>.","🥭 Para un sabor tropical, prueba el <strong>zumo de mango</strong>."],
+sumos:"🧃 Tenemos cupuaçu, acerola, açaí, guayaba, mango, maracuyá, fresa, cajá, anacardo, aguacate, coco, umbu, tamarindo, cacao y batido de fruta. Los zumos cuestan <strong>4,00 €</strong>; <strong>cajá y anacardo 4,50 €</strong>.",
+precos:"💰 Coxinha de pollo: <strong>3,00 €</strong>. Coxinha pollo/catupiry: <strong>3,50 €</strong>. Pasteles: <strong>4,00 €</strong>; pollo + queso y carne + queso: <strong>4,50 €</strong>. Hamburguesa y Hot Dog: <strong>7,00 €</strong>. Brigadeiro: <strong>1,00 €</strong>. Beijinho: <strong>1,00 €</strong>. Casadinho: <strong>1,50 €</strong>. Zumos: <strong>4,00 €</strong>; cajá y anacardo: <strong>4,50 €</strong>.",
+menu:"🍽️ Tenemos coxinhas, pasteles, empadas, kibe, esfirras, quiches, bocadillos, dulces y zumos naturales.",
+horario:"⏰ De lunes a sábado, de <strong>07:00 a 20:00</strong>. Domingo cerrado.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 ¡De nada! ¡Disfruta de los sabores de Gley Sabores!"
+},
+fr:{
+melhor:["😋 Je recommande la <strong>coxinha au poulet</strong> !","🥠 Je choisirais la <strong>pâtisserie poulet + fromage</strong>.","🧃 Pour quelque chose de rafraîchissant, je recommande le <strong>jus de fruit de la passion</strong>.","🥟 Mon choix serait la <strong>coxinha au poulet et catupiry</strong>.","🥭 Pour une saveur tropicale, essayez le <strong>jus de mangue</strong>."],
+sumos:"🧃 Nous avons cupuaçu, acérola, açaï, goyave, mangue, fruit de la passion, fraise, cajá, noix de cajou, avocat, coco, umbu, tamarin, cacao et smoothie aux fruits. Les jus coûtent <strong>4,00 €</strong> ; <strong>cajá et noix de cajou 4,50 €</strong>.",
+precos:"💰 Coxinha au poulet : <strong>3,00 €</strong>. Coxinha poulet/catupiry : <strong>3,50 €</strong>. Pâtisseries : <strong>4,00 €</strong> ; poulet + fromage et viande + fromage : <strong>4,50 €</strong>. Burger et Hot Dog : <strong>7,00 €</strong>. Brigadeiro : <strong>1,00 €</strong>. Beijinho : <strong>1,00 €</strong>. Casadinho : <strong>1,50 €</strong>. Jus : <strong>4,00 €</strong> ; cajá et noix de cajou : <strong>4,50 €</strong>.",
+menu:"🍽️ Nous proposons des coxinhas, pâtisseries, empadas, kibe, esfirras, quiches, snacks, douceurs et jus naturels.",
+horario:"⏰ Du lundi au samedi, de <strong>07h00 à 20h00</strong>. Fermé le dimanche.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 Avec plaisir ! Profitez des saveurs de Gley Sabores !"
+}
+};
+
+let idiomaAtual=localStorage.getItem("gleyIdioma")||"pt";
+
+function normalizar(t){
+return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+}
+function escolher(lista){return lista[Math.floor(Math.random()*lista.length)]}
+
+function aplicarIdioma(lang){
+  if(!traducoes[lang]) lang="pt";
+  idiomaAtual=lang;
+  localStorage.setItem("gleyIdioma",lang);
+  document.documentElement.lang=lang==="pt"?"pt-PT":lang;
+
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const chave=el.getAttribute("data-i18n");
+    if(traducoes[lang][chave]!==undefined) el.innerHTML=traducoes[lang][chave];
+  });
+
+  const inp=document.getElementById("entradaIA");
+  if(inp) inp.placeholder=traducoes[lang].placeholder;
+  const busca=document.getElementById("buscaProdutos");
+  if(busca && traducoes[lang].buscaPlaceholder) busca.placeholder=traducoes[lang].buscaPlaceholder;
+
+  const btn=document.querySelector(".ia-enviar button");
+  if(btn) btn.textContent=traducoes[lang].enviar;
+
+  const aviso=document.getElementById("avisoLoja");
+  if(aviso) aviso.innerHTML=traducoes[lang].avisoLoja;
+
+  const seletor=document.getElementById("seletorIdioma");
+  if(seletor) seletor.value=lang;
+}
+function abrirIA(){
+const caixa=document.getElementById("iaCaixa");
+caixa.style.display=caixa.style.display==="block"?"none":"block";
+if(caixa.style.display==="block") setTimeout(()=>document.getElementById("entradaIA").focus(),100);
+}
+function adicionarMensagem(texto,tipo){
+const d=document.createElement("div"); d.className="mensagem "+tipo; d.innerHTML=texto;
+const m=document.getElementById("mensagens"); m.appendChild(d); m.scrollTop=m.scrollHeight;
+}
+function perguntar(t){document.getElementById("entradaIA").value=t;enviarPergunta()}
+
+
+function mostrarMenuPastel(){
+  const lang=idiomaAtual;
+  const menus={
+    pt:"🥠 <strong>Menu de Pastéis</strong><br><br>• Pastel de queijo<br>• Pastel de pizza<br>• Pastel de frango<br>• Pastel de carne<br><br>Escolha o que quiser e adicione ao carrinho pelo menu. 😋",
+    en:"🥠 <strong>Pastry Menu</strong><br><br>• Cheese pastry<br>• Pizza pastry<br>• Chicken pastry<br>• Beef pastry<br><br>Choose what you want and add it to your cart from the menu. 😋",
+    es:"🥠 <strong>Menú de Pasteles</strong><br><br>• Pastel de queso<br>• Pastel de pizza<br>• Pastel de pollo<br>• Pastel de carne<br><br>Elige lo que quieras y añádelo al carrito desde el menú. 😋",
+    fr:"🥠 <strong>Menu des pâtisseries salées</strong><br><br>• Fromage<br>• Pizza<br>• Poulet<br>• Viande<br><br>Choisissez ce que vous voulez et ajoutez-le au panier depuis le menu. 😋"
+  };
+  adicionarMensagem(menus[lang]||menus.pt,"bot");
+}
+function responder(pergunta){
+const p=normalizar(pergunta), r=respostas[idiomaAtual];
+if(!p) return idiomaAtual==="pt"?"Digite uma pergunta 😊":idiomaAtual==="en"?"Type a question 😊":idiomaAtual==="es"?"Escribe una pregunta 😊":"Écrivez une question 😊";
+if((p.includes("pastel")||p.includes("pasteis")||p.includes("pastéis")) &&
+   !p.includes("recomenda") && !p.includes("recommend") && !p.includes("mejor") && !p.includes("recommande") && !p.includes("melhor")){
+  mostrarMenuPastel();
+  return "";
+}
+if(p.includes("melhor")||p.includes("recomenda")||p.includes("recommend")||p.includes("mejor")||p.includes("recommande")) return escolher(r.melhor);
+if(p.includes("sumo")||p.includes("suco")||p.includes("juice")||p.includes("zumo")||p.includes("jus")) return r.sumos;
+if(p.includes("preco")||p.includes("quanto")||p.includes("custa")||p.includes("price")||p.includes("precio")||p.includes("prix")||p.includes("valor")) return r.precos;
+if(p.includes("horario")||p.includes("abre")||p.includes("fecha")||p.includes("hours")||p.includes("horario")||p.includes("horaire")) return r.horario;
+if(p.includes("onde")||p.includes("local")||p.includes("endereco")||p.includes("morada")||p.includes("where")||p.includes("donde")||p.includes("où")) return r.local;
+if(p.includes("menu")||p.includes("tem")||p.includes("vendem")||p.includes("have")||p.includes("menu")||p.includes("tienen")) return r.menu;
+if(p.includes("obrigado")||p.includes("obrigada")||p.includes("thanks")||p.includes("gracias")||p.includes("merci")) return r.obrigado;
+return idiomaAtual==="pt"?"🤔 Posso ajudar com menu, preços, sumos, recomendações, horário ou localização.":idiomaAtual==="en"?"🤔 I can help with the menu, prices, juices, recommendations, opening hours or location.":idiomaAtual==="es"?"🤔 Puedo ayudar con el menú, precios, zumos, recomendaciones, horario o ubicación.":"🤔 Je peux vous aider avec le menu, les prix, les jus, les recommandations, les horaires ou l’adresse.";
+}
+function enviarPergunta(){
+const input=document.getElementById("entradaIA"), texto=input.value.trim(); if(!texto)return;
+adicionarMensagem(texto,"usuario"); input.value="";
+setTimeout(()=>{
+  const resposta=responder(texto);
+  if(resposta) adicionarMensagem(resposta,"bot");
+},300);
+}
+document.getElementById("entradaIA").addEventListener("keydown",e=>{if(e.key==="Enter")enviarPergunta()});
+const seletorIdioma=document.getElementById("seletorIdioma");
+if(seletorIdioma){
+  seletorIdioma.value=idiomaAtual;
+  seletorIdioma.addEventListener("change",e=>aplicarIdioma(e.target.value));
+}
+aplicarIdioma(idiomaAtual);
+
+/* ===== Carrinho / pedido pelo WhatsApp ===== */
+const carrinho=[];
+const LIMITE_PEDIDO=5;
+function quantidadeTotalCarrinho(){return carrinho.reduce((t,x)=>t+x.qtd,0);}
+function precoNumero(v){return parseFloat(v.replace("€","").replace(".","").replace(",",".").trim())||0}
+function adicionarAoCarrinho(btn){
+  const nome=btn.dataset.nome, preco=precoNumero(btn.dataset.preco);
+  if(quantidadeTotalCarrinho()>=LIMITE_PEDIDO){alert("⚠️ O limite é de 5 itens por pedido.");return;}
+  const item=carrinho.find(x=>x.nome===nome);
+  if(item)item.qtd++; else carrinho.push({nome,preco,qtd:1});
+  renderCarrinho(); abrirCarrinho(true);
+}
+function renderCarrinho(){
+  const box=document.getElementById("carrinhoItens"), qtd=document.getElementById("qtdCarrinho"), totalEl=document.getElementById("totalCarrinho");
+  let qtdTotal=0,total=0;
+  if(!carrinho.length){box.innerHTML='<div class="carrinho-vazio">Seu pedido está vazio.</div>';}
+  else{
+    box.innerHTML=carrinho.map((x,i)=>{qtdTotal+=x.qtd;total+=x.preco*x.qtd;return `<div class="carrinho-item"><div><strong>${x.nome}</strong><br>${x.preco.toFixed(2).replace(".",",")} € × ${x.qtd}</div><div><button onclick="alterarQtd(${i},-1)">−</button> <button onclick="alterarQtd(${i},1)">+</button></div></div>`}).join("");
+  }
+  qtd.textContent=qtdTotal; totalEl.textContent=total.toFixed(2).replace(".",",")+" €";
+}
+function alterarQtd(i,d){
+  if(d>0 && quantidadeTotalCarrinho()>=LIMITE_PEDIDO){alert("⚠️ O limite é de 5 itens por pedido.");return;}
+  carrinho[i].qtd+=d;if(carrinho[i].qtd<=0)carrinho.splice(i,1);renderCarrinho();
+}
+function abrirCarrinho(forcar){
+    const p=document.getElementById("carrinhoPainel");
+  if(forcar)p.style.display="block";else p.style.display=p.style.display==="block"?"none":"block";
+}
+function finalizarPedido(){
+  if(!carrinho.length){alert("Adicione pelo menos um produto ao pedido.");return;}
+  const horario=document.getElementById("horarioLevantamento").value;
+  if(!horario){alert("Escolha o horário de levantamento.");return;}
+  let total=0;
+  const linhas=carrinho.map(x=>{total+=x.preco*x.qtd;return `• ${x.nome} x${x.qtd} — ${(x.preco*x.qtd).toFixed(2).replace(".",",")} €`;}).join("\n");
+  const msg=`Olá Gley Sabores! 👋\n\nQuero fazer este pedido:\n${linhas}\n\nTotal: ${total.toFixed(2).replace(".",",")} €\n📅 Horário de levantamento: ${horario}`;
+  window.open("https://wa.me/351919037858?text="+encodeURIComponent(msg),"_blank");
+  carrinho.length=0; document.getElementById("horarioLevantamento").value=""; renderCarrinho();
+}
+function adicionarAoCarrinhoPorNome(nome,preco){adicionarAoCarrinho({dataset:{nome,preco}});}
+function irCategoria(chave){const el=document.querySelector('[data-i18n="'+chave+'"]');if(el)el.scrollIntoView({behavior:"smooth",block:"center"});}
+document.addEventListener("DOMContentLoaded",()=>{
+  renderCarrinho();
+  const busca=document.getElementById("buscaProdutos");
+  if(busca)busca.addEventListener("input",()=>{
+    const termo=normalizar(busca.value);
+    document.querySelectorAll(".produto").forEach(el=>el.style.display=!termo||normalizar(el.innerText).includes(termo)?"flex":"none");
+  });
+});
+
+
+/* ===== Arrastar IA e carrinho ===== */
+function tornarArrastavel(el, chave){
+  if(!el)return;
+  const salvo=localStorage.getItem(chave);
+  if(salvo){
+    try{
+      const p=JSON.parse(salvo);
+      el.style.left=p.left+"px";
+      el.style.top=p.top+"px";
+      el.style.right="auto";
+      el.style.bottom="auto";
+    }catch(e){}
+  }
+
+  let arrastando=false, inicioX=0, inicioY=0, baseX=0, baseY=0, moveu=false;
+
+  function ponto(e){
+    const t=e.touches?e.touches[0]:e;
+    return {x:t.clientX,y:t.clientY};
+  }
+  function iniciar(e){
+    const p=ponto(e);
+    const r=el.getBoundingClientRect();
+    inicioX=p.x; inicioY=p.y; baseX=r.left; baseY=r.top;
+    arrastando=true; moveu=false;
+    // Não cancela o toque aqui: um toque simples precisa continuar funcionando.
+  }
+  function mover(e){
+    if(!arrastando)return;
+    const p=ponto(e);
+    const dx=p.x-inicioX,dy=p.y-inicioY;
+    if(Math.abs(dx)+Math.abs(dy)>8){
+      moveu=true;
+      const w=el.offsetWidth,h=el.offsetHeight;
+      const x=Math.max(5,Math.min(window.innerWidth-w-5,baseX+dx));
+      const y=Math.max(5,Math.min(window.innerHeight-h-5,baseY+dy));
+      el.style.left=x+"px";el.style.top=y+"px";
+      el.style.right="auto";el.style.bottom="auto";
+      if(e.cancelable)e.preventDefault();
+    }
+  }
+  function terminar(){
+    if(!arrastando)return;
+    arrastando=false;
+    if(moveu){
+      const r=el.getBoundingClientRect();
+      localStorage.setItem(chave,JSON.stringify({left:r.left,top:r.top}));
+      el.dataset.arrastado="1";
+      setTimeout(()=>el.dataset.arrastado="0",50);
+    }
+  }
+
+  el.addEventListener("mousedown",iniciar);
+  window.addEventListener("mousemove",mover);
+  window.addEventListener("mouseup",terminar);
+  el.addEventListener("touchstart",iniciar,{passive:true});
+  window.addEventListener("touchmove",mover,{passive:false});
+  window.addEventListener("touchend",terminar);
+  el.addEventListener("click",function(e){
+    if(el.dataset.arrastado==="1"){
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  },true);
+}
+
+function adicionarAoCarrinhoPorNome(nome,preco){adicionarAoCarrinho({dataset:{nome,preco}});}
+function irCategoria(chave){const el=document.querySelector('[data-i18n="'+chave+'"]');if(el)el.scrollIntoView({behavior:"smooth",block:"center"});}
+document.addEventListener("DOMContentLoaded",()=>{
+  tornarArrastavel(document.querySelector(".ia-botao"),"gley_pos_ia");
+  tornarArrastavel(document.querySelector(".carrinho-flutuante"),"gley_pos_carrinho");
+});
+
+function consultarBolo(nome){
+ const msg=`Olá Gley Sabores! 👋 Gostaria de verificar a disponibilidade do ${nome}. Sei que preciso confirmar pelo WhatsApp, levantar na loja e pagar no balcão.`;
+ window.open("https://wa.me/351919037858?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+
+<script>
+(function(){
+  const respostasCategoria = {
+    salgados: "Oi! 😊 Se você gosta de salgados, recomendo começar pelas nossas opções mais pedidas. Quer que eu te mostre os salgados e te ajude a escolher?",
+    pasteis: "Oi! 😊 Para pastéis, posso te ajudar a escolher o recheio. Quer ver as opções disponíveis?",
+    lanches: "Oi! 😊 Posso recomendar um lanche para você! Quer ver os nossos lanches?",
+    doces: "Oi! 😊 Se estiver com vontade de doce, posso recomendar uma opção. Quer ver os nossos doces?",
+    sumos: "Oi! 😊 Posso recomendar um sumo natural para acompanhar seu pedido. Quer ver as opções?"
+  };
+
+  function responderOi(){
+    const campo = document.getElementById("entradaIA");
+    if(campo) campo.value = "Oi";
+    const botao = document.querySelector(".ia-enviar button");
+    if(botao) botao.click();
+  }
+
+  function recomendarCategoria(cat){
+    const texto = respostasCategoria[cat];
+    if(!texto) return;
+
+    const caixa = document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+    if(caixa){
+      const msg = document.createElement("div");
+      msg.className = "ia-mensagem ia-bot";
+      msg.textContent = texto;
+      caixa.appendChild(msg);
+      caixa.scrollTop = caixa.scrollHeight;
+      return;
+    }
+
+    const campo = document.getElementById("entradaIA");
+    if(campo){
+      campo.value = texto;
+      const botao = document.querySelector(".ia-enviar button");
+      if(botao) botao.click();
+    }
+  }
+
+  document.addEventListener("click", function(e){
+    const el = e.target.closest("[data-categoria], .categoria, .categoria-card, .menu-categoria");
+    if(!el) return;
+
+    const raw = (el.dataset.categoria || el.textContent || "").toLowerCase();
+    let cat = null;
+    if(raw.includes("salgad")) cat="salgados";
+    else if(raw.includes("past")) cat="pasteis";
+    else if(raw.includes("lanche")) cat="lanches";
+    else if(raw.includes("doce")) cat="doces";
+    else if(raw.includes("sumo") || raw.includes("suco")) cat="sumos";
+    if(cat) setTimeout(()=>recomendarCategoria(cat), 100);
+  });
+
+  // Faz a IA responder "Oi" quando o visitante cumprimenta.
+  document.addEventListener("click", function(e){
+    const el=e.target.closest(".ia-enviar, .ia-enviar button");
+    if(!el) return;
+    const campo=document.getElementById("entradaIA");
+    if(campo && /^oi\b/i.test(campo.value.trim())){
+      setTimeout(()=>{
+        const caixa=document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+        if(caixa){
+          const msg=document.createElement("div");
+          msg.className="ia-mensagem ia-bot";
+          msg.textContent="Oi! 😊 Bem-vindo à Gley Sabores! Como posso ajudar você hoje?";
+          caixa.appendChild(msg);
+          caixa.scrollTop=caixa.scrollHeight;
+        }
+      }, 250);
+    }
+  });
+})();
+</script>
+
+
+<script>
+window.gleyIADicionario = {
+  saudacoes: ["oi","olá","ola","bom dia","boa tarde","boa noite","hey"],
+  categorias: {
+    salgados: ["salgado","salgados","coxinha","empada","risole","kibe","quibe","bolinha de queijo"],
+    pasteis: ["pastel","pastéis","pasteis"],
+    lanches: ["lanche","lanches","hambúrguer","hamburguer","sanduíche","sanduiche"],
+    doces: ["doce","doces","brigadeiro","bolo","sobremesa"],
+    sumos: ["sumo","sumos","suco","sucos","sumo natural","suco natural","bebida"]
+  },
+  pedidos: ["quero","quero pedir","pedir","pedido","comprar","adicionar","adiciona","me vê","me de","vou querer"],
+  disponibilidade: ["tem","têm","disponível","disponivel","disponibilidade","o que tem","quais tem"],
+  levantamento: ["buscar","levantar","levantamento","retirar","retirada","recolher","recolha"],
+  horario: ["horário","horario","hora","quando abre","quando fecha","aberto","aberta","funciona"],
+  domingo: ["domingo","domingos"],
+  naoGuardar: ["guardar","guardam","guardado","reservar","reserva","segurar","seguram"]
+};
+
+window.gleyIAEntender = function(texto){
+  const t = (texto || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  const d = window.gleyIADicionario;
+  const encontrar = (obj) => Object.entries(obj).find(([_, termos]) => termos.some(x => t.includes(x)))?.[0] || null;
+  return {
+    texto: t,
+    categoria: encontrar(d.categorias),
+    saudacao: d.saudacoes.some(x => t.includes(x)),
+    pedido: d.pedidos.some(x => t.includes(x)),
+    disponibilidade: d.disponibilidade.some(x => t.includes(x)),
+    levantamento: d.levantamento.some(x => t.includes(x)),
+    horario: d.horario.some(x => t.includes(x)),
+    domingo: d.domingo.some(x => t.includes(x)),
+    naoGuardar: d.naoGuardar.some(x => t.includes(x))
+  };
+};
+</script>
+
+
+
+
+
+<script>
+(function(){
+  const GLEY_IA = {
+    saudacoes: /^(oi+|ol+a+|ola+|hey|hi|bom dia|boa tarde|boa noite)\b/i,
+    confirmacoes: /^(ok|okay|certo|certo\.|sim|beleza|blz|tá|ta|entendi|obrigado|obrigada)\b/i,
+    categorias: {
+      salgados: /\b(salgado|salgados|coxinha|empada|risole|quibe|kibe)\b/i,
+      pasteis: /\b(pastel|pastéis|pasteis)\b/i,
+      lanches: /\b(lanche|lanches|hambúrguer|hamburguer|sanduiche|sanduíche)\b/i,
+      doces: /\b(doce|doces|brigadeiro|bolo|sobremesa)\b/i,
+      sumos: /\b(sumo|sumos|suco|sucos|bebida)\b/i
+    }
+  };
+
+  function respostaIA(texto){
+    const t = String(texto || "").trim();
+
+    if(!t) return "Oi! 😊 Escreva o que você procura e eu vou tentar ajudar.";
+
+    if(GLEY_IA.saudacoes.test(t)){
+      return "Oi! 😊 Bem-vindo à Gley Sabores! Como posso ajudar você hoje?";
+    }
+
+    if(GLEY_IA.confirmacoes.test(t)){
+      return "Perfeito! 😊 Estou aqui para ajudar. Quer ver os nossos salgados, pastéis, lanches ou doces?";
+    }
+
+    if(GLEY_IA.categorias.sumos.test(t)){
+      return "🧃 Os sumos são vendidos mediante consulta. Toque em “Consultar” ao lado dos sumos para falar conosco pelo WhatsApp e confirmar os sabores disponíveis.";
+    }
+
+    if(GLEY_IA.categorias.salgados.test(t)){
+      return "🥟 Recomendo os nossos salgados! Quer ver as opções disponíveis e escolher o seu?";
+    }
+
+    if(GLEY_IA.categorias.pasteis.test(t)){
+      return "🥟 Posso ajudar você a escolher um pastel. Quer ver os recheios disponíveis?";
+    }
+
+    if(GLEY_IA.categorias.lanches.test(t)){
+      return "🍔 Posso recomendar um lanche. Quer ver as opções do menu?";
+    }
+
+    if(GLEY_IA.categorias.doces.test(t)){
+      return "🍫 Que tal um doce? Posso mostrar as opções disponíveis.";
+    }
+
+    if(/\b(horario|horário|abre|aberto|fecha|fechado|domingo)\b/i.test(t)){
+      if(/\bdomingo\b/i.test(t)){
+        return "🗓️ Aos domingos estamos fechados. Funcionamos de segunda a sábado, das 08:00 às 19:00.";
+      }
+      return "🕘 Funcionamos de segunda a sábado, das 08:00 às 19:00. Domingo estamos fechados.";
+    }
+
+    return "😊 Entendi! Posso ajudar com o menu, pedidos, horários e disponibilidade. O que você gostaria de saber?";
+  }
+
+  // Expõe a função para o restante do site.
+  window.gleyResponderIA = respostaIA;
+
+  // Intercepta o envio do chat existente e mostra a resposta diretamente.
+  function instalarIA(){
+    const campo = document.getElementById("entradaIA");
+    const botao = document.querySelector(".ia-enviar button");
+    if(!campo || !botao || botao.dataset.gleyIAOk) return;
+
+    botao.dataset.gleyIAOk = "1";
+
+    botao.addEventListener("click", function(e){
+      const texto = campo.value.trim();
+      if(!texto) return;
+
+      const caixa = document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+      if(caixa){
+        setTimeout(function(){
+          const msg = document.createElement("div");
+          msg.className = "ia-mensagem ia-bot";
+          msg.textContent = respostaIA(texto);
+          caixa.appendChild(msg);
+          caixa.scrollTop = caixa.scrollHeight;
+        }, 80);
+      }
+    }, true);
+  }
+
+  document.addEventListener("DOMContentLoaded", instalarIA);
+  setTimeout(instalarIA, 300);
+  setTimeout(instalarIA, 1000);
+})();
+</script>
+
+
+<script>
+(function(){
+  const isSuco = (el) => {
+    const txt = (el?.textContent || "").toLowerCase();
+    return /\b(sumo|sumos|suco|sucos)\b/.test(txt);
+  };
+
+  function marcarSumos(){
+    document.querySelectorAll("button, .produto, .produto-card, .product-card, article, .item-produto").forEach(el=>{
+      if(!isSuco(el)) return;
+
+      el.classList.add("produto-consulta");
+      el.setAttribute("data-consulta","true");
+
+      const botoes = el.querySelectorAll("button, .adicionar, .btn-adicionar, [onclick*='adicionar'], [onclick*='Adicionar']");
+      botoes.forEach(btn=>{
+        btn.disabled = true;
+        btn.textContent = "Consultar disponibilidade";
+        btn.title = "Este produto é vendido mediante consulta de disponibilidade.";
+        btn.onclick = function(ev){
+          ev.preventDefault();
+          ev.stopPropagation();
+          abrirConsultaSuco();
+          return false;
+        };
+      });
+    });
+  }
+
+  window.abrirConsultaSuco = function(){
+    const mensagem = "Olá! Gostaria de consultar a disponibilidade dos sumos da Gley Sabores. Quais sabores estão disponíveis hoje?";
+    const telefone = (window.GLEY_CONFIG && window.GLEY_CONFIG.whatsapp) || "351000000000";
+    const url = "https://wa.me/" + telefone + "?text=" + encodeURIComponent(mensagem);
+    window.open(url, "_blank");
+  };
+
+  document.addEventListener("click", function(e){
+    const btn = e.target.closest("button, a");
+    if(!btn) return;
+    if(isSuco(btn) && /adicionar|comprar|pedir|carrinho/i.test(btn.textContent || "")){
+      e.preventDefault();
+      e.stopPropagation();
+      abrirConsultaSuco();
+    }
+  }, true);
+
+  document.addEventListener("DOMContentLoaded", marcarSumos);
+  setTimeout(marcarSumos, 300);
+  setTimeout(marcarSumos, 1000);
+})();
+</script>
+
+
+<script>
+(function(){
+  const saudacao = /^(oi+|ol+a+|ola+|olá+|hey|hi)(\s+|[,!.]|\b)/i;
+  const tudoBem = /\b(tudo\s*bem|como\s+vai|como\s+voce\s+esta|como\s+você\s+está)\b/i;
+
+  window.gleyRespostaConversa = function(texto){
+    const t = String(texto || "").trim();
+
+    if(saudacao.test(t) && tudoBem.test(t)){
+      return "Oi! 😊 Tudo bem por aqui! O que você deseja pedir hoje?";
+    }
+    if(saudacao.test(t)){
+      return "Oi! 😊 Tudo bem? O que você deseja pedir hoje?";
+    }
+    if(/^\s*(ok|okay|certo|sim|beleza|blz|ta|tá)\s*[!.]?\s*$/i.test(t)){
+      return "Perfeito! 😊 O que você deseja pedir?";
+    }
+    if(/\b(sumo|sumos|suco|sucos)\b/i.test(t)){
+      return "🧃 Os sumos são vendidos mediante consulta. Toque em “Consultar” ao lado dos sumos para falar conosco pelo WhatsApp e confirmar os sabores disponíveis.";
+    }
+    return null;
+  };
+
+  function instalarResposta(){
+    const campo = document.getElementById("entradaIA");
+    const btn = document.querySelector(".ia-enviar button");
+    if(!campo || !btn || btn.dataset.gleyConversacao) return;
+
+    btn.dataset.gleyConversacao = "1";
+    btn.addEventListener("click", function(e){
+      const texto = campo.value.trim();
+      const resposta = window.gleyRespostaConversa(texto);
+      if(!resposta) return;
+
+      // Tenta impedir respostas genéricas/duplicadas do motor antigo.
+      e.stopImmediatePropagation();
+
+      const caixa = document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+      if(caixa){
+        const msg = document.createElement("div");
+        msg.className = "ia-mensagem ia-bot";
+        msg.textContent = resposta;
+        caixa.appendChild(msg);
+        caixa.scrollTop = caixa.scrollHeight;
+      }
+      campo.value = "";
+    }, true);
+  }
+
+  document.addEventListener("DOMContentLoaded", instalarResposta);
+  setTimeout(instalarResposta, 200);
+  setTimeout(instalarResposta, 800);
+  setTimeout(instalarResposta, 1500);
+})();
+</script>
+
+
+<div class="sumos-consulta">
+  🧃 <strong>Sumos / Sucos naturais</strong>
+  <button type="button" class="btn-consultar-sumos" onclick="abrirConsultaSuco()">Consultar</button>
+</div>
+
+<script>
+(function(){
+  window.gleyRespostaDireta = function(texto){
+    const t = String(texto || "").trim();
+
+    if (/^(oi|olá|ola|oie|oii|oiii)\b/i.test(t)) {
+      if (/(tudo\s*bem|como\s+est[aá]|como\s+vai)/i.test(t)) {
+        return "Oi! 😊 Tudo bem por aqui! O que você deseja?";
+      }
+      return "Oi! 😊 Tudo bem? O que você deseja?";
+    }
+
+    if (/^(ok|okay|certo|sim|beleza|blz|tá|ta)\s*[!.]?$/i.test(t)) {
+      return "Perfeito! 😊 O que você deseja?";
+    }
+
+    if (/\b(sumo|sumos|suco|sucos)\b/i.test(t)) {
+      return "🧃 Os sumos têm os preços habituais do menu. Para saber os sabores disponíveis hoje, toque em “💬 Consultar” ao lado dos sumos e entre em contacto connosco pelo WhatsApp.";
+    }
+
+    return null;
+  };
+
+  function instalar(){
+    const campo = document.getElementById("entradaIA");
+    const botao = document.querySelector(".ia-enviar button");
+    if(!campo || !botao || botao.dataset.gleyDireta) return;
+    botao.dataset.gleyDireta = "1";
+
+    botao.addEventListener("click", function(e){
+      const texto = campo.value.trim();
+      const resposta = window.gleyRespostaDireta(texto);
+      if(!resposta) return;
+
+      e.preventDefault();
+      e.stopImmediatePropagation();
+
+      const caixa = document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+      if(caixa){
+        const msg = document.createElement("div");
+        msg.className = "ia-mensagem ia-bot";
+        msg.textContent = resposta;
+        caixa.appendChild(msg);
+        caixa.scrollTop = caixa.scrollHeight;
+      }
+      campo.value = "";
+    }, true);
+  }
+
+  document.addEventListener("DOMContentLoaded", instalar);
+  setTimeout(instalar, 300);
+  setTimeout(instalar, 1000);
+  setTimeout(instalar, 2000);
+})();
+</script>
+
+
+<script>
+(function(){
+  window.gleyRespostaValores = function(texto){
+    const t = String(texto || "").trim();
+
+    if (/\b(sumo|sumos|suco|sucos)\b/i.test(t) &&
+        /\b(preço|preco|valor|valores|quanto|custa|custam|€|euro|euros)\b/i.test(t)) {
+      return "🧃 Os preços são os habituais do menu. Para consultar os sabores e a disponibilidade dos sumos, toque em “💬 Consultar” ao lado dos sumos e fale connosco pelo WhatsApp.";
+    }
+
+    if (/\b(preço|preco|valor|valores|quanto|custa|custam|€|euro|euros)\b/i.test(t)) {
+      return "💬 Os preços são os habituais do menu. Se quiser confirmar a disponibilidade de algum produto, entre em contacto connosco pelo WhatsApp.";
+    }
+
+    return null;
+  };
+
+  function instalarValores(){
+    const campo = document.getElementById("entradaIA");
+    const botao = document.querySelector(".ia-enviar button");
+    if(!campo || !botao || botao.dataset.gleyValores) return;
+    botao.dataset.gleyValores = "1";
+
+    botao.addEventListener("click", function(e){
+      const resposta = window.gleyRespostaValores(campo.value.trim());
+      if(!resposta) return;
+
+      e.preventDefault();
+      e.stopImmediatePropagation();
+
+      const caixa = document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+      if(caixa){
+        const msg = document.createElement("div");
+        msg.className = "ia-mensagem ia-bot";
+        msg.textContent = resposta;
+        caixa.appendChild(msg);
+        caixa.scrollTop = caixa.scrollHeight;
+      }
+      campo.value = "";
+    }, true);
+  }
+
+  document.addEventListener("DOMContentLoaded", instalarValores);
+  setTimeout(instalarValores, 300);
+  setTimeout(instalarValores, 1000);
+  setTimeout(instalarValores, 2000);
+})();
+</script>
+
+
+<script>
+(function(){
+  window.gleyRespostaPrecosNormais = function(texto){
+    const t = String(texto || "").trim();
+    if (/\b(sumo|sumos|suco|sucos)\b/i.test(t) &&
+        /\b(preço|preco|valor|valores|quanto|custa|custam|€|euro|euros)\b/i.test(t)) {
+      return "🧃 Os preços dos sumos são os habituais do menu. Para saber quais sabores estão disponíveis hoje, toque em “💬 Consultar” ao lado dos sumos e fale connosco pelo WhatsApp.";
+    }
+    if (/\b(preço|preco|valor|valores|quanto|custa|custam|€|euro|euros)\b/i.test(t)) {
+      return "💰 Os preços são os habituais do menu. Se quiser confirmar a disponibilidade de algum produto, fale connosco pelo WhatsApp.";
+    }
+    return null;
+  };
+
+  function instalarPrecosNormais(){
+    const campo=document.getElementById("entradaIA");
+    const botao=document.querySelector(".ia-enviar button");
+    if(!campo || !botao || botao.dataset.gleyPrecosNormais) return;
+    botao.dataset.gleyPrecosNormais="1";
+    botao.addEventListener("click",function(e){
+      const resposta=window.gleyRespostaPrecosNormais(campo.value);
+      if(!resposta) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      const caixa=document.querySelector(".ia-chat, .chat-ia, #chatIA, .ia-mensagens");
+      if(caixa){
+        const msg=document.createElement("div");
+        msg.className="ia-mensagem ia-bot";
+        msg.textContent=resposta;
+        caixa.appendChild(msg);
+        caixa.scrollTop=caixa.scrollHeight;
+      }
+      campo.value="";
+    },true);
+  }
+  document.addEventListener("DOMContentLoaded",instalarPrecosNormais);
+  setTimeout(instalarPrecosNormais,300);
+  setTimeout(instalarPrecosNormais,1000);
+})();
+</script>
+
+
+<section class="destaque-abacaxi">
+  <div>
+    <strong>🍍 Sumo de Abacaxi</strong>
+    <span>Disponível para pedido</span>
+  </div>
+  <button type="button" class="btn-adicionar-abacaxi" onclick="adicionarAbacaxi()">+ Adicionar</button>
+</section>
+
+<script>
+(function(){
+  window.adicionarAbacaxi = function(){
+    const possiveis = document.querySelectorAll(
+      'button, [role="button"], .adicionar, .btn-adicionar, [onclick]'
+    );
+    for(const el of possiveis){
+      const txt=(el.textContent||"").toLowerCase();
+      if((txt.includes("abacaxi") || txt.includes("ananás") || txt.includes("ananas"))
+         && /adicionar|add|comprar|pedido/.test(txt)
+         && !el.classList.contains("btn-adicionar-abacaxi")){
+        el.click();
+        return;
+      }
+    }
+    const campo=document.getElementById("entradaIA");
+    const btn=document.querySelector(".ia-enviar button");
+    if(campo && btn){
+      campo.value="Quero pedir o sumo de abacaxi.";
+      btn.click();
+    }
+  };
+})();
+</script>
+
+<script>
+(function(){
+  window.gleyRespostaAbacaxi = function(texto){
+    const t=String(texto||"");
+    if(/\b(sumo|suco)\b/i.test(t) && /\b(abacaxi|anan[aá]s|ananas)\b/i.test(t)){
+      return "🍍 O sumo de abacaxi pode ser pedido diretamente pelo site. Toque em “+ Adicionar” no destaque para colocar no pedido.";
+    }
+    return null;
+  };
+  function instalar(){
+    const campo=document.getElementById("entradaIA");
+    const botao=document.querySelector(".ia-enviar button");
+    if(!campo||!botao||botao.dataset.gleyAbacaxi) return;
+    botao.dataset.gleyAbacaxi="1";
+    botao.addEventListener("click",function(e){
+      const r=window.gleyRespostaAbacaxi(campo.value);
+      if(!r)return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      const caixa=document.querySelector(".ia-chat,.chat-ia,#chatIA,.ia-mensagens");
+      if(caixa){
+        const msg=document.createElement("div");
+        msg.className="ia-mensagem ia-bot";
+        msg.textContent=r;
+        caixa.appendChild(msg);
+        caixa.scrollTop=caixa.scrollHeight;
+      }
+      campo.value="";
+    },true);
+  }
+  document.addEventListener("DOMContentLoaded",instalar);
+  setTimeout(instalar,400);
+  setTimeout(instalar,1200);
+})();
+</script>
+</body>
+</html>
